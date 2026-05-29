@@ -1,0 +1,28 @@
+# Eksperimen Supervised Machine Learning
+# Nama: Faresa Prasetyo Nugroho
+# Dataset: Mushroom Classification
+
+## Deskripsi Dataset
+Dataset klasifikasi jamur (edible vs poisonous) dari UCI Machine Learning Repository.
+Fitur: cap-shape, cap-surface, cap-color, bruises, odor, gill-attachment, dll.
+Target: class (edible=e / poisonous=p)
+
+## Preprocessing
+- Encoding fitur kategorikal menggunakan LabelEncoder
+- Split data: 80% train, 20% test (stratified)
+- Dataset: mushrooms_preprocessed.csv (sudah di-preprocess)
+
+## Model
+- Algoritma: Random Forest Classifier
+- n_estimators: 100
+- random_state: 42
+
+## Metrik Evaluasi
+- Accuracy, Precision, Recall, F1 Score (weighted average)
+- Confusion Matrix
+
+## Tools
+- MLflow untuk experiment tracking
+- GitHub Actions untuk CI/CD workflow
+- Prometheus + Grafana untuk monitoring
+- Flask untuk model serving (inference API)

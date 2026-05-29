@@ -1,0 +1,26 @@
+# Workflow CI/CD — Mushroom Classification
+# Repository: github.com/Faresapn/Workflow-CI
+
+## Pipeline Overview
+1. Push code ke GitHub
+2. GitHub Actions trigger otomatis
+3. Install dependencies (conda/pip)
+4. Jalankan MLflow project (modelling.py)
+5. Log metrics & artifacts ke MLflow
+
+## GitHub Actions Workflow
+File: .github/workflows/workflow-ci.yml
+- Trigger: push ke main branch
+- Environment: Ubuntu latest, Python 3.11
+- Steps: checkout → install deps → run MLflow project
+
+## MLflow Tracking
+- Experiment: Mushroom_Classification_Baseline
+- Autolog: enabled (metrics, params, artifacts)
+- Logged metrics: accuracy, precision, recall, f1
+- Artifacts: confusion_matrix.csv, model.pkl
+
+## Tools Used
+- GitHub Actions (CI/CD)
+- MLflow (experiment tracking + model registry)
+- Conda (environment management via MLProject)
